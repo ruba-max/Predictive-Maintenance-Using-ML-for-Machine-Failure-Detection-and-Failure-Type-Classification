@@ -1,19 +1,18 @@
 # Predictive Maintenance Using ML for Machine Failure Detection and Failure Type Classification
-## 📌 Project Overview
 
-###### This project focuses on developing a Predictive Maintenance system using Machine Learning to identify whether a machine will fail (binary classification) and classify the type of failure (multiclass classification).
-Using the AI4I 2020 Predictive Maintenance Dataset, the project analyzes industrial sensor readings—such as air temperature, process temperature, rotational speed, torque, and tool wear—to detect machine failure patterns and classify failure modes including TWF, HDF, PWF, OSF, and RNF.
+This project focuses on developing a Predictive Maintenance system using Machine Learning to identify whether a machine will fail and classify the type of failure. Using the AI4I 2020 Predictive Maintenance Dataset, the project analyzes industrial sensor readings—such as air temperature, process temperature, rotational speed, torque, and tool wear—to detect machine failure patterns and classify failure modes, including TWF, HDF, PWF, OSF, and RNF.
 
-#### The workflow includes:
-###### Sensor data exploration
-###### Outlier detection
-###### Feature engineering
-###### Binary & multiclass ML modeling
-###### Model evaluation
-###### Feature importance analysis using ELI5
-###### Real-world prediction on new samples
+## The workflow includes:
 
-###### This project demonstrates a complete end-to-end predictive maintenance pipeline suitable for real industrial applications.
+1. Sensor data exploration
+2. Outlier detection
+3. Feature engineering
+4. Binary & multiclass ML modeling
+5. Model evaluation
+6. Feature importance analysis using ELI5
+7. Real-world prediction on new samples
+
+This project demonstrates a complete end-to-end predictive maintenance pipeline suitable for real industrial applications.
 
 ## 🎯 Objectives
 #### Binary Classification
@@ -35,56 +34,18 @@ Using the AI4I 2020 Predictive Maintenance Dataset, the project analyzes industr
 
 ## 📁 Dataset
 
-###### Name: AI4I 2020 Predictive Maintenance Dataset
-###### Source: UCI Machine Learning Repository
-###### Features Include:
-###### Air temperature [K]	Machine air temperature
-###### Process temperature [K]	Internal process temp
-###### Rotational speed [rpm]	Machine RPM
-###### Torque [Nm]	Current torque level
-###### Tool wear [min]	Tool usage time
-###### Machine failure	Binary failure indicator
-###### TWF / HDF / PWF / OSF / RNF	Failure mode indicators
-###### Type (L/M/H)	Product quality type
+Name: AI4I 2020 Predictive Maintenance Dataset
 
-###### Total Samples: 10,000
-###### Total Features: 14
+Source: UCI Machine Learning Repository
 
 ## ⚙️ Methodology
 
-#### 1️⃣ Data Loading & Preprocessing
-###### Loaded CSV sensor data
-###### Checked missing values
-###### Converted categorical “Type” to numeric
-###### Created new column Failure_type using failure mode flags
-#### 2️⃣ Exploratory Data Analysis (EDA)
-###### Class distribution visualization
-###### Scatter plots between temperatures
-###### Relationship between failure types
-###### Boxplots for outlier detection in RPM, Torque, and Tool Wear
-#### 3️⃣ Feature Engineering
-###### Inputs used for modeling:
-###### Air temperature [K]
-###### Process temperature [K]
-###### Rotational speed [rpm]
-###### Torque [Nm]
-###### Tool wear [min]
-#### 4️⃣ Model Development
-###### Built two ML models:
-###### Random Forest Classifier
-###### Logistic Regression
-###### Performed:
-###### Train-test split
-###### Model training
-###### Accuracy evaluation
-###### Confusion matrix visualization
-#### 5️⃣ Model Interpretation with ELI5
-###### Feature importance scores
-###### Permutation importance
-###### Explanation of single predictions
-###### Helps understand why the model predicted failure
-#### 6️⃣ Failure Type Classification
-###### Switched target to Failure_type (multiclass) and trained both models again.
+1. Data Loading & Preprocessing
+2. Exploratory Data Analysis (EDA)
+3. Feature Engineering
+4. Model Development
+5. Failure Type Classification
+
 
 ## 🚀 Results & Insights
 
